@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Periodic Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .periodic-table {
+      display: grid;
+      grid-template-columns: repeat(18, 70px);
+      grid-gap: 4px;
+    }
+
+    .element {
+      border: 1px solid #ccc;
+      background-color: #fff;
+      text-align: center;
+      padding: 6px;
+      border-radius: 6px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+
+    .element:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .element .number {
+      font-size: 12px;
+      color: #555;
+    }
+
+    .element .symbol {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 4px 0;
+    }
+
+    .element .name {
+      font-size: 10px;
+      color: #777;
+    }
+
+    /* Group Colors */
+    .alkali {
+      background-color: #ff9999;
+    }
+
+    .alkaline-earth {
+      background-color: #ffd699;
+    }
+
+    .transition {
+      background-color: #99ccff;
+    }
+
+    .post-transition {
+      background-color: #99ff99;
+    }
+
+    .metalloid {
+      background-color: #cc99ff;
+    }
+
+    .nonmetal {
+      background-color: #ffcc99;
+    }
+
+    .halogen {
+      background-color: #ff9966;
+    }
+
+    .noble-gas {
+      background-color: #66ccff;
+    }
+
+    .lanthanide {
+      background-color: #ffccff;
+    }
+
+    .actinide {
+      background-color: #ff99cc;
+    }
+
+    .empty {
+      background-color: transparent;
+      border: none;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="periodic-table">
+
+    <!-- Row 1 -->
+    <div class="element nonmetal">
+      <div class="number">1</div>
+      <div class="symbol">H</div>
+      <div class="name">Hydrogen</div>
+    </div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="element noble-gas">
+      <div class="number">2</div>
+      <div class="symbol">He</div>
+      <div class="name">Helium</div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="element alkali">
+      <div class="number">3</div>
+      <div class="symbol">Li</div>
+      <div class="name">Lithium</div>
+    </div>
+    <div class="element alkaline-earth">
+      <div class="number">4</div>
+      <div class="symbol">Be</div>
+      <div class="name">Beryllium</div>
+    </div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="element nonmetal">
+      <div class="number">5</div>
+      <div class="symbol">B</div>
+      <div class="name">Boron</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">6</div>
+      <div class="symbol">C</div>
+      <div class="name">Carbon</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">7</div>
+      <div class="symbol">N</div>
+      <div class="name">Nitrogen</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">8</div>
+      <div class="symbol">O</div>
+      <div class="name">Oxygen</div>
+    </div>
+    <div class="element halogen">
+      <div class="number">9</div>
+      <div class="symbol">F</div>
+      <div class="name">Fluorine</div>
+    </div>
+    <div class="element noble-gas">
+      <div class="number">10</div>
+      <div class="symbol">Ne</div>
+      <div class="name">Neon</div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="element alkali">
+      <div class="number">11</div>
+      <div class="symbol">Na</div>
+      <div class="name">Sodium</div>
+    </div>
+    <div class="element alkaline-earth">
+      <div class="number">12</div>
+      <div class="symbol">Mg</div>
+      <div class="name">Magnesium</div>
+    </div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="element nonmetal">
+      <div class="number">13</div>
+      <div class="symbol">Al</div>
+      <div class="name">Aluminium</div>
+    </div>
+    <div class="element metalloid">
+      <div class="number">14</div>
+      <div class="symbol">Si</div>
+      <div class="name">Silicon</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">15</div>
+      <div class="symbol">P</div>
+      <div class="name">Phosphorus</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">16</div>
+      <div class="symbol">S</div>
+      <div class="name">Sulfur</div>
+    </div>
+    <div class="element halogen">
+      <div class="number">17</div>
+      <div class="symbol">Cl</div>
+      <div class="name">Chlorine</div>
+    </div>
+    <div class="element noble-gas">
+      <div class="number">18</div>
+      <div class="symbol">Ar</div>
+      <div class="name">Argon</div>
+    </div>
+
+    <!-- Row 4 (Transition Metals) -->
+    <div class="element alkali">
+      <div class="number">19</div>
+      <div class="symbol">K</div>
+      <div class="name">Potassium</div>
+    </div>
+    <div class="element alkaline-earth">
+      <div class="number">20</div>
+      <div class="symbol">Ca</div>
+      <div class="name">Calcium</div>
+    </div>
+    <div class="element transition">
+      <div class="number">21</div>
+      <div class="symbol">Sc</div>
+      <div class="name">Scandium</div>
+    </div>
+    <div class="element transition">
+      <div class="number">22</div>
+      <div class="symbol">Ti</div>
+      <div class="name">Titanium</div>
+    </div>
+    <div class="element transition">
+      <div class="number">23</div>
+      <div class="symbol">V</div>
+      <div class="name">Vanadium</div>
+    </div>
+    <div class="element transition">
+      <div class="number">24</div>
+      <div class="symbol">Cr</div>
+      <div class="name">Chromium</div>
+    </div>
+    <div class="element transition">
+      <div class="number">25</div>
+      <div class="symbol">Mn</div>
+      <div class="name">Manganese</div>
+    </div>
+    <div class="element transition">
+      <div class="number">26</div>
+      <div class="symbol">Fe</div>
+      <div class="name">Iron</div>
+    </div>
+    <div class="element transition">
+      <div class="number">27</div>
+      <div class="symbol">Co</div>
+      <div class="name">Cobalt</div>
+    </div>
+    <div class="element transition">
+      <div class="number">28</div>
+      <div class="symbol">Ni</div>
+      <div class="name">Nickel</div>
+    </div>
+    <div class="element transition">
+      <div class="number">29</div>
+      <div class="symbol">Cu</div>
+      <div class="name">Copper</div>
+    </div>
+    <div class="element transition">
+      <div class="number">30</div>
+      <div class="symbol">Zn</div>
+      <div class="name">Zinc</div>
+    </div>
+    <div class="element post-transition">
+      <div class="number">31</div>
+      <div class="symbol">Ga</div>
+      <div class="name">Gallium</div>
+    </div>
+    <div class="element post-transition">
+      <div class="number">32</div>
+      <div class="symbol">Ge</div>
+      <div class="name">Germanium</div>
+    </div>
+    <div class="element metalloid">
+      <div class="number">33</div>
+      <div class="symbol">As</div>
+      <div class="name">Arsenic</div>
+    </div>
+    <div class="element nonmetal">
+      <div class="number">34</div>
+      <div class="symbol">Se</div>
+      <div class="name">Selenium</div>
+    </div>
+    <div class="element halogen">
+      <div class="number">35</div>
+      <div class="symbol">Br</div>
+      <div class="name">Bromine</div>
+    </div>
+    <div class="element noble-gas">
+      <div class="number">36</div>
+      <div class="symbol">Kr</div>
+      <div class="name">Krypton</div>
+    </div>
+
+    
+  </div>
+</body>
+
+</html>
